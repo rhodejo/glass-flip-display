@@ -7,7 +7,7 @@ You can turn the whole Google Glass Explorer Edition interface upside down by re
 | Glass version | Build | Patched file | MD5 | Tested on a Glass |
 | --- | --- | --- | --- | --- |
 | XE23 | XRH19 | [android.policy.180.odex](../../raw/main/android.policy.180.odex) | `0f0141b9a080aa08fffcc21e1f2385d8` | Yes |
-| XE24 | XRH35 | [android.policy.180.xe24.odex](../../raw/main/android.policy.180.xe24.odex) | `dab24d8e3df2a19b07488bf8daa18548` | Not yet |
+| XE24 | XRH35 | [android.policy.180.xe24.odex](../../raw/main/android.policy.180.xe24.odex) | `dab24d8e3df2a19b07488bf8daa18548` | Yes |
 
 **Download the touchpad file (same for both versions):**
 
